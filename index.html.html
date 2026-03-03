@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>日本版DBS 認定対象事業者 対応チェックリスト【2026年12月施行対応版】</title>
+<meta name="description" content="こども性暴力防止法（日本版DBS）2026年12月25日施行対応。学習塾・スポーツクラブ・音楽教室・認可外保育施設等の認定対象事業者向け全7フェーズ・110項目の完全チェックリスト。">
+<meta property="og:title" content="日本版DBS 認定対象事業者 対応チェックリスト【2026年12月施行対応版】">
+<meta property="og:description" content="こども性暴力防止法（日本版DBS）2026年12月施行に向けた全7フェーズ・110項目の完全対応チェックリスト。学習塾・スポーツクラブ・習い事教室等の事業者必携。">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="日本版DBS 認定対象事業者 対応チェックリスト">
+<meta name="twitter:description" content="2026年12月25日施行対応。全7フェーズ・110項目の完全チェックリスト。">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --blue-dark:#1565C0;--blue:#1E88E5;--blue-light:#42A5F5;--blue-bg:#E3F2FD;
+  --purple-dark:#6A1B9A;--purple:#9C27B0;
+  --orange-dark:#E65100;--orange:#FF6D00;
+  --teal-dark:#00695C;--teal:#00897B;
+  --sky-dark:#0277BD;--sky:#0288D1;
+  --green-dark:#558B2F;--green:#7CB342;
+  --red-dark:#B71C1C;--red:#E53935;
+  --text:#2D3748;--text-light:#546E7A;--text-xlight:#90A4AE;
+  --bg:#F0F4F8;--card-shadow:0 2px 14px rgba(0,0,0,0.09);--radius:14px;--radius-sm:8px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Hiragino Kaku Gothic ProN','Hiragino Sans','Noto Sans JP','Meiryo',sans-serif;background:var(--bg);color:var(--text);font-size:14px;line-height:1.75;padding-bottom:60px}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* ===== STICKY BAR ===== */
+#sticky-bar{position:sticky;top:0;z-index:1000;background:rgba(21,101,192,0.97);backdrop-filter:blur(6px);padding:10px 16px;display:flex;align-items:center;gap:12px;box-shadow:0 2px 10px rgba(0,0,0,0.25)}
+#sticky-bar .sb-label{color:rgba(255,255,255,0.9);font-size:12px;font-weight:600;white-space:nowrap;flex-shrink:0}
+#sticky-bar .sb-bar-wrap{flex:1;background:rgba(255,255,255,0.25);border-radius:10px;height:10px;overflow:hidden}
+#sticky-bar .sb-bar{height:100%;border-radius:10px;background:linear-gradient(90deg,#80DEEA,#A5D6A7);transition:width .4s ease;width:0%}
+#sticky-bar .sb-pct{color:white;font-size:15px;font-weight:800;min-width:44px;text-align:right;flex-shrink:0}
+.sb-actions{display:flex;gap:6px;flex-shrink:0}
+.sb-btn{background:rgba(255,255,255,0.2);color:white;border:1px solid rgba(255,255,255,0.3);border-radius:6px;padding:5px 10px;font-size:11px;cursor:pointer;transition:background .2s;white-space:nowrap;font-family:inherit}
+.sb-btn:hover{background:rgba(255,255,255,0.35)}
+
+/* ===== LAYOUT ===== */
+.container{max-width:940px;margin:0 auto;padding:24px 16px}
+
+/* ===== HERO ===== */
+.hero{background:linear-gradient(135deg,#0D47A1 0%,#1565C0 40%,#1E88E5 75%,#42A5F5 100%);border-radius:var(--radius);padding:40px 36px;margin-bottom:24px;position:relative;overflow:hidden;color:white}
+.hero::before{content:'';position:absolute;top:-60px;right:-60px;width:260px;height:260px;background:rgba(255,255,255,0.06);border-radius:50%}
+.hero::after{content:'';position:absolute;bottom:-70px;right:80px;width:200px;height:200px;background:rgba(255,255,255,0.04);border-radius:50%}
+.hero-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,0.22);color:white;font-size:11px;font-weight:700;padding:4px 12px;border-radius:20px;margin-bottom:14px;letter-spacing:.5px;border:1px solid rgba(255,255,255,0.3)}
+.hero-version{position:absolute;top:18px;right:22px;font-size:11px;background:rgba(255,255,255,0.18);padding:4px 12px;border-radius:20px;border:1px solid rgba(255,255,255,0.25)}
+.hero h1{font-size:26px;font-weight:800;line-height:1.4;letter-spacing:.3px;margin-bottom:10px;position:relative}
+.hero h1 .sub{font-size:15px;font-weight:400;opacity:.88;display:block;margin-bottom:4px}
+.hero-meta{font-size:12px;opacity:.82;margin-top:12px;position:relative}
+.hero-stats{display:flex;gap:16px;margin-top:18px;position:relative;flex-wrap:wrap}
+.hero-stat{text-align:center;background:rgba(255,255,255,0.18);border-radius:10px;padding:10px 16px;border:1px solid rgba(255,255,255,0.22);min-width:76px}
+.hero-stat .hs-num{font-size:20px;font-weight:800;display:block}
+.hero-stat .hs-label{font-size:10px;opacity:.85}
+
+/* ===== PROGRESS CARD ===== */
+.progress-card{background:white;border-radius:var(--radius);padding:22px 26px;margin-bottom:20px;box-shadow:var(--card-shadow);border-left:5px solid var(--blue)}
+.progress-card h3{font-size:14px;color:var(--blue);margin-bottom:12px}
+.progress-bar-wrap{background:var(--blue-bg);border-radius:10px;height:16px;overflow:hidden;margin-bottom:10px}
+.progress-bar{background:linear-gradient(90deg,var(--blue),var(--blue-light));height:100%;border-radius:10px;transition:width .5s ease;width:0%}
+.progress-text{font-size:13px;color:var(--text-light);display:flex;align-items:center;gap:8px}
+.progress-text .pct{font-weight:800;color:var(--blue);font-size:22px}
+.phase-mini-bars{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:14px}
+.pmb{text-align:center}
+.pmb .pmb-label{font-size:10px;color:var(--text-xlight);margin-bottom:3px}
+.pmb .pmb-track{background:#ECEFF1;border-radius:4px;height:6px;overflow:hidden}
+.pmb .pmb-fill{height:100%;border-radius:4px;transition:width .4s}
+.pmb .pmb-pct{font-size:9px;color:var(--text-xlight);margin-top:2px}
+.pmb.done .pmb-label{color:#388E3C;font-weight:700}
+
+/* ===== INFO CARDS ===== */
+.info-card{background:white;border-radius:var(--radius);padding:20px 24px;margin-bottom:20px;box-shadow:var(--card-shadow)}
+.info-card.green{border-left:5px solid #66BB6A}
+.info-card.yellow{border-left:5px solid #FFD54F;background:#FFFDE7}
+.info-card h3{font-size:14px;font-weight:700;margin-bottom:10px}
+.info-card.green h3{color:#388E3C}
+.info-card.yellow h3{color:#F57F17}
+.info-card p{font-size:13px;color:var(--text-light);margin-bottom:6px}
+.req-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.req-item{background:white;border-radius:var(--radius-sm);padding:12px 16px;border-left:4px solid #FFB300;font-size:12px;color:#4E342E;line-height:1.6}
+.req-item .num{font-weight:800;color:#F57F17;font-size:13px}
+.req-examples{font-size:12px;color:#795548;margin-top:10px;padding:8px 12px;background:rgba(255,255,255,0.7);border-radius:6px}
+
+/* ===== SCHEDULE ===== */
+.schedule-card{background:white;border-radius:var(--radius);padding:20px 24px;margin-bottom:24px;box-shadow:var(--card-shadow);border-left:5px solid #7C4DFF}
+.schedule-card h3{font-size:14px;font-weight:700;color:#512DA8;margin-bottom:14px}
+.timeline-row{display:flex;align-items:flex-start;gap:0}
+.tl-item{flex:1;text-align:center;position:relative;padding:0 4px}
+.tl-item::before{content:'';position:absolute;top:16px;left:50%;right:-50%;height:2px;background:#D1C4E9;z-index:0}
+.tl-item:last-child::before{display:none}
+.tl-dot{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;margin:0 auto 6px;position:relative;z-index:1;font-weight:800;color:white}
+.tl-month{font-size:11px;font-weight:700;color:#512DA8}
+.tl-label{font-size:10px;color:var(--text-light);line-height:1.4;margin-top:2px}
+.tl-dot.t1{background:var(--blue)}
+.tl-dot.t2{background:var(--purple)}
+.tl-dot.t3{background:var(--orange)}
+.tl-dot.t4{background:var(--teal)}
+.tl-dot.t5{background:var(--red-dark);box-shadow:0 0 0 4px rgba(183,28,28,0.2)}
+
+/* ===== PHASE CARDS ===== */
+.phase-card{background:white;border-radius:var(--radius);margin-bottom:16px;box-shadow:var(--card-shadow);overflow:hidden;transition:box-shadow .2s}
+.phase-card:hover{box-shadow:0 4px 20px rgba(0,0,0,0.13)}
+.phase-card.completed{outline:2px solid #66BB6A}
+.phase-header{padding:18px 24px;display:flex;align-items:center;gap:14px;cursor:pointer;user-select:none;position:relative}
+.phase-header::after{content:'▼';position:absolute;right:20px;font-size:11px;opacity:.7;transition:transform .3s}
+.phase-card.collapsed .phase-header::after{transform:rotate(-90deg)}
+.phase-num{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.95);font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center;flex-shrink:0;border:2px solid rgba(255,255,255,0.6);position:relative}
+.phase-card.completed .phase-num::after{content:'✓';position:absolute;top:-5px;right:-5px;width:18px;height:18px;background:#43A047;color:white;border-radius:50%;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.phase-title{flex:1;min-width:0}
+.phase-title h2{font-size:16px;font-weight:700;color:white}
+.phase-title p{font-size:11px;opacity:.85;margin-top:2px;color:rgba(255,255,255,0.9)}
+.phase-counter{font-size:12px;font-weight:700;background:rgba(255,255,255,0.2);padding:4px 10px;border-radius:20px;color:white;flex-shrink:0;margin-right:22px}
+.phase-1 .phase-header{background:linear-gradient(135deg,#1565C0,#1E88E5)}
+.phase-1 .phase-num{color:#1565C0}
+.phase-2 .phase-header{background:linear-gradient(135deg,#6A1B9A,#9C27B0)}
+.phase-2 .phase-num{color:#6A1B9A}
+.phase-3 .phase-header{background:linear-gradient(135deg,#E65100,#FF6D00)}
+.phase-3 .phase-num{color:#E65100}
+.phase-4 .phase-header{background:linear-gradient(135deg,#00695C,#00897B)}
+.phase-4 .phase-num{color:#00695C}
+.phase-5 .phase-header{background:linear-gradient(135deg,#0277BD,#0288D1)}
+.phase-5 .phase-num{color:#0277BD}
+.phase-6 .phase-header{background:linear-gradient(135deg,#558B2F,#7CB342)}
+.phase-6 .phase-num{color:#558B2F}
+.phase-7 .phase-header{background:linear-gradient(135deg,#B71C1C,#E53935)}
+.phase-7 .phase-num{color:#B71C1C}
+.phase-body{padding:6px 24px 24px;display:block}
+.phase-card.collapsed .phase-body{display:none}
+.phase-desc{background:#F8F9FA;border-radius:var(--radius-sm);padding:12px 16px;margin:14px 0;font-size:12px;color:var(--text-light);border-left:4px solid #CFD8DC;line-height:1.75}
+
+/* ===== SUB SECTIONS ===== */
+.sub-section{margin-top:18px}
+.sub-title{font-size:13px;font-weight:700;color:#37474F;padding:8px 14px;background:#ECEFF1;border-radius:6px;margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.sub-title.required{background:#FFF3E0;color:#E65100}
+.sub-title .req-badge{background:#E65100;color:white;font-size:10px;padding:2px 8px;border-radius:10px;font-weight:700}
+
+/* ===== CHECK ITEMS ===== */
+.check-item{display:flex;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:7px;margin-bottom:2px;transition:background .15s,opacity .2s}
+.check-item:hover{background:#F5F7FA}
+.check-item input[type="checkbox"]{width:18px;height:18px;cursor:pointer;flex-shrink:0;margin-top:2px;accent-color:var(--blue)}
+.check-item label{font-size:13px;color:#455A64;cursor:pointer;flex:1;line-height:1.65}
+.check-item input:checked+label{color:#9E9E9E;text-decoration:line-through}
+.check-item.important label{font-weight:600;color:#37474F}
+.check-item.important input:checked+label{font-weight:400;color:#9E9E9E}
+.check-item.warning label::before{content:'⚠️ '}
+
+/* ===== BOXES ===== */
+.alert-box{background:#FFEBEE;border:1px solid #EF9A9A;border-radius:var(--radius-sm);padding:14px 18px;margin:14px 0;font-size:12px;color:#B71C1C;line-height:1.75}
+.alert-box .box-title{font-weight:800;margin-bottom:6px;font-size:13px;display:flex;align-items:center;gap:5px}
+.info-box{background:#E3F2FD;border:1px solid #90CAF9;border-radius:var(--radius-sm);padding:14px 18px;margin:14px 0;font-size:12px;color:#0D47A1;line-height:1.75}
+.info-box .box-title{font-weight:700;margin-bottom:4px;font-size:13px}
+.success-box{background:#E8F5E9;border:1px solid #A5D6A7;border-radius:var(--radius-sm);padding:14px 18px;margin:14px 0;font-size:12px;color:#1B5E20;line-height:1.75}
+.success-box .box-title{font-weight:700;margin-bottom:4px;font-size:13px}
+.inner-timeline{background:#F3F0FF;border-radius:var(--radius-sm);padding:14px 18px;margin:14px 0}
+.inner-timeline h4{font-size:12px;font-weight:700;color:#6A1B9A;margin-bottom:10px}
+.inner-timeline table{width:100%;border-collapse:collapse;font-size:12px}
+.inner-timeline th{background:#9C27B0;color:white;padding:7px 10px;text-align:left}
+.inner-timeline td{padding:7px 10px;border-bottom:1px solid #E1BEE7;vertical-align:top}
+.inner-timeline tr:last-child td{border-bottom:none}
+
+/* ===== REF SECTION ===== */
+.ref-section{background:white;border-radius:var(--radius);padding:22px 26px;margin-top:24px;box-shadow:var(--card-shadow)}
+.ref-section h3{font-size:16px;font-weight:700;color:var(--blue);margin-bottom:16px;border-bottom:2px solid var(--blue-bg);padding-bottom:10px}
+.ref-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ref-item{background:#F8FBFF;border:1px solid #BBDEFB;border-radius:var(--radius-sm);padding:12px 16px;font-size:12px}
+.ref-item .ref-label{font-weight:700;color:#1565C0;margin-bottom:4px;font-size:13px}
+.ref-item .ref-value{color:#455A64;line-height:1.6}
+.disclaimer{margin-top:16px;padding:12px 16px;background:#FFF8F8;border-radius:var(--radius-sm);font-size:11px;color:#9E9E9E;line-height:1.7;border:1px solid #FFCDD2}
+
+/* ===== SHARE ===== */
+.share-section{background:white;border-radius:var(--radius);padding:22px 26px;margin-top:16px;box-shadow:var(--card-shadow);text-align:center}
+.share-section h3{font-size:15px;font-weight:700;color:#37474F;margin-bottom:14px}
+.share-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;gap:6px;padding:10px 20px;border-radius:8px;font-size:13px;font-weight:600;text-decoration:none;cursor:pointer;border:none;transition:opacity .2s;font-family:inherit}
+.share-btn:hover{opacity:.85;text-decoration:none}
+.share-btn.tw{background:#000;color:white}
+.share-btn.copy{background:var(--blue);color:white}
+.share-btn.print{background:#546E7A;color:white}
+
+/* ===== CELEBRATION ===== */
+#celebration{display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,0.5);align-items:center;justify-content:center}
+#celebration.show{display:flex}
+.cele-card{background:white;border-radius:20px;padding:40px 48px;text-align:center;max-width:400px;box-shadow:0 20px 60px rgba(0,0,0,0.3);animation:popIn .4s ease}
+@keyframes popIn{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
+.cele-emoji{font-size:64px;margin-bottom:10px}
+.cele-title{font-size:22px;font-weight:800;color:#1565C0;margin-bottom:8px}
+.cele-sub{font-size:14px;color:var(--text-light);margin-bottom:20px;line-height:1.7}
+.cele-close{background:var(--blue);color:white;border:none;padding:12px 28px;border-radius:8px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit}
+
+/* ===== FOOTER ===== */
+.footer{text-align:center;padding:20px;font-size:11px;color:var(--text-xlight);margin-top:24px;line-height:1.8}
+
+/* ===== PRINT ===== */
+@media print{
+  body{background:white;font-size:10pt}
+  #sticky-bar,.share-section{display:none!important}
+  .container{max-width:100%;padding:0}
+  .phase-card{break-inside:avoid;box-shadow:none;border:1px solid #ddd;margin-bottom:10px}
+  .phase-card.collapsed .phase-body{display:block!important}
+  .hero{border-radius:0;padding:20px}
+  .progress-card,.info-card,.ref-section,.schedule-card{box-shadow:none;border:1px solid #ddd}
+  .check-item input[type="checkbox"]{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:640px){
+  .hero{padding:28px 20px}
+  .hero h1{font-size:20px}
+  .hero-stats{gap:8px}
+  .hero-stat{padding:8px 10px}
+  .req-grid{grid-template-columns:1fr}
+  .ref-grid{grid-template-columns:1fr}
+  .phase-mini-bars{grid-template-columns:repeat(4,1fr)}
+  .pmb:nth-child(n+5){display:none}
+  .timeline-row{flex-direction:column;gap:8px}
+  .tl-item::before{display:none}
+  .tl-item{display:flex;align-items:center;gap:10px;text-align:left}
+  .tl-dot{margin:0;flex-shrink:0}
+  .share-btns{flex-direction:column}
+  #sticky-bar .sb-label{display:none}
+  .hero-version{display:none}
+  .sb-actions .sb-btn:nth-child(3){display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== STICKY BAR ===== -->
+<div id="sticky-bar">
+  <span class="sb-label">📊 全体進捗</span>
+  <div class="sb-bar-wrap"><div class="sb-bar" id="sbBar"></div></div>
+  <span class="sb-pct"><span id="sbPct">0</span>%</span>
+  <div class="sb-actions">
+    <button class="sb-btn" onclick="window.print()">🖨️ 印刷</button>
+    <button class="sb-btn" id="hideBtn" onclick="toggleHide()">✅ 完了を隠す</button>
+    <button class="sb-btn" onclick="resetAll()">🔄 リセット</button>
+  </div>
+</div>
+
+<div class="container">
+
+<!-- ===== HERO ===== -->
+<div class="hero">
+  <div class="hero-version">📅 2026年3月版</div>
+  <div class="hero-badge">🛡️ こども性暴力防止法 対応</div>
+  <h1>
+    <span class="sub">日本版DBS（こども性暴力防止法）</span>
+    認定対象事業者 対応チェックリスト
+  </h1>
+  <div class="hero-meta">2026年12月25日施行対応版 ｜ 学習塾・スポーツクラブ・音楽教室・ダンススクール・認可外保育施設・放課後児童クラブ 等</div>
+  <div class="hero-stats">
+    <div class="hero-stat"><span class="hs-num">7</span><span class="hs-label">フェーズ</span></div>
+    <div class="hero-stat"><span class="hs-num" id="heroTotal">110</span><span class="hs-label">チェック項目</span></div>
+    <div class="hero-stat"><span class="hs-num">30,000<small style="font-size:11px">円</small></span><span class="hs-label">申請手数料</span></div>
+    <div class="hero-stat"><span class="hs-num" style="font-size:14px">2026/12/25</span><span class="hs-label">施行日</span></div>
+  </div>
+</div>
+
+<!-- ===== PROGRESS ===== -->
+<div class="progress-card">
+  <h3>📊 チェック進捗状況</h3>
+  <div class="progress-bar-wrap"><div class="progress-bar" id="progressBar"></div></div>
+  <div class="progress-text">
+    <span class="pct"><span id="progressPct">0</span>%</span>
+    <span>達成 ｜ <strong id="checkedCount">0</strong> / <strong id="totalCount">0</strong> 項目完了</span>
+  </div>
+  <div class="phase-mini-bars" id="miniBarContainer"></div>
+</div>
+
+<!-- ===== INTRO ===== -->
+<div class="info-card green">
+  <h3>📋 本チェックリストについて</h3>
+  <p>本チェックリストは、「<strong>学校設置者等及び民間教育保育等事業者による児童対象性暴力等の防止等のための措置に関する法律（こども性暴力防止法）</strong>」に基づく<strong>認定対象事業者（民間教育保育等事業者）</strong>が、2026年12月25日の施行に向けて準備すべき事項を7つのフェーズに整理したものです。</p>
+  <p>認定を受けた事業者は、義務対象事業者（学校・認可保育所等）と<strong>同等レベルの措置の実施</strong>が求められます。認定は任意ですが、一度取得すると継続的な義務が生じますので、慎重に検討・準備してください。</p>
+  <p style="font-size:12px;color:#388E3C;margin-top:8px;font-weight:600;">✅ チェックの状態はブラウザに自動保存されます（次回も引き続き使えます）</p>
+</div>
+
+<!-- ===== 4要件 ===== -->
+<div class="info-card yellow">
+  <h3>🏫 認定対象事業者の4つの必須要件</h3>
+  <div class="req-grid">
+    <div class="req-item"><span class="num">① 修業期間要件：</span><br>6か月以上の期間中に2回以上、同じこどもが参加できること</div>
+    <div class="req-item"><span class="num">② 対面要件：</span><br>こどもと対面で接すること（オンライン専門は対象外）</div>
+    <div class="req-item"><span class="num">③ 場所要件：</span><br>こどもの自宅以外の、事業者が用意した場所で活動すること</div>
+    <div class="req-item"><span class="num">④ 人数要件：</span><br>こどもに何かを教える者が3人以上いること</div>
+  </div>
+  <div class="req-examples">📍 主な対象業種：<strong>学習塾・スポーツクラブ・音楽教室・ダンススクール・認可外保育施設・放課後児童クラブ・各種習い事教室</strong>（4要件をすべて満たすもの）</div>
+</div>
+
+<!-- ===== SCHEDULE ===== -->
+<div class="schedule-card">
+  <h3>📅 準備スケジュール目安</h3>
+  <div class="timeline-row">
+    <div class="tl-item"><div class="tl-dot t1">1</div><div class="tl-month">今すぐ</div><div class="tl-label">GビズID<br>取得開始</div></div>
+    <div class="tl-item"><div class="tl-dot t2">2</div><div class="tl-month">2026年前半</div><div class="tl-label">規程整備・<br>就業規則改定</div></div>
+    <div class="tl-item"><div class="tl-dot t3">3</div><div class="tl-month">2026年10月</div><div class="tl-label">認定申請<br>完了（目安）</div></div>
+    <div class="tl-item"><div class="tl-dot t4">4</div><div class="tl-month">2026年12月</div><div class="tl-label">認定取得・<br>犯罪確認開始</div></div>
+    <div class="tl-item"><div class="tl-dot t5">5</div><div class="tl-month">2027年前半</div><div class="tl-label">現職者の<br>確認完了</div></div>
+  </div>
+</div>
+
+<!-- ===== PHASE 1 ===== -->
+<div class="phase-card phase-1" id="phase-1">
+  <div class="phase-header" onclick="togglePhase('phase-1')">
+    <div class="phase-num" id="pnum-1">1</div>
+    <div class="phase-title"><h2>認定申請前の準備チェック</h2><p>事業要件の確認・GビズID取得・法人情報整備</p></div>
+    <div class="phase-counter" id="counter1">0/12</div>
+  </div>
+  <div class="phase-body">
+    <div class="phase-desc">認定申請を行う前に、自社事業が「民間教育事業」の4要件を満たすか確認します。また、オンライン申請に必須のGビズIDは取得に2週間程度かかるため、最初に手続きを開始してください。</div>
+    <div class="sub-section">
+      <div class="sub-title">【1-1】事業要件の確認</div>
+      <div class="check-item important"><input type="checkbox" id="c101"><label for="c101">修業期間が6か月以上であることを確認した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c102"><label for="c102">こどもと対面で指導していることを確認した（オンラインのみは対象外）</label></div>
+      <div class="check-item important"><input type="checkbox" id="c103"><label for="c103">事業者が用意した場所（こどもの自宅以外）で活動していることを確認した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c104"><label for="c104">指導者が3人以上在籍していることを確認した（雇用形態・ボランティア問わず）</label></div>
+      <div class="check-item"><input type="checkbox" id="c105"><label for="c105">こどもの受入れ実績があることを確認した</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【1-2】GビズIDの取得</div>
+      <div class="info-box">
+        <div class="box-title">ℹ️ GビズIDとは</div>
+        デジタル庁が提供する事業者向け共通認証サービスです。認定申請はGビズIDがないとオンライン申請できません。取得に<strong>2週間程度</strong>かかるため、今すぐ手続きを開始してください。→ <a href="https://gbiz-id.go.jp/" target="_blank">https://gbiz-id.go.jp/</a>
+      </div>
+      <div class="check-item important"><input type="checkbox" id="c106"><label for="c106">GビズIDプライム（代表者用）の取得手続きを開始した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c107"><label for="c107">GビズIDプライムの取得が完了した</label></div>
+      <div class="check-item"><input type="checkbox" id="c108"><label for="c108">担当者用のGビズIDメンバーを発行した（必要な場合）</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【1-3】法人情報・事業書類の整備</div>
+      <div class="check-item"><input type="checkbox" id="c109"><label for="c109">法人登記事項証明書を取得した（法人の場合）</label></div>
+      <div class="check-item"><input type="checkbox" id="c110"><label for="c110">事業の概要が分かる書類（パンフレット・カリキュラム等）を準備した</label></div>
+      <div class="check-item"><input type="checkbox" id="c111"><label for="c111">対象施設の所在地を示す書類を準備した</label></div>
+      <div class="check-item"><input type="checkbox" id="c112"><label for="c112">教育保育等従事者の業務内容・人数を整理した</label></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PHASE 2 ===== -->
+<div class="phase-card phase-2" id="phase-2">
+  <div class="phase-header" onclick="togglePhase('phase-2')">
+    <div class="phase-num" id="pnum-2">2</div>
+    <div class="phase-title"><h2>規程・書類の整備チェック</h2><p>認定申請の必須要件 ｜ 対処規程・情報管理規程・就業規則等</p></div>
+    <div class="phase-counter" id="counter2">0/24</div>
+  </div>
+  <div class="phase-body">
+    <div class="phase-desc">認定申請には「児童対象性暴力等対処規程」と「情報管理規程」の作成が必須です。また、認定取得後のトラブルを防ぐために就業規則・採用プロセスの整備も必ず行ってください。作成には時間がかかるため早めに着手しましょう。</div>
+    <div class="alert-box">
+      <div class="box-title">🚨 重要：認定申請の必須要件</div>
+      以下の2つの規程がなければ認定申請が受理されません。専門家（行政書士・社会保険労務士等）への相談も検討してください。
+    </div>
+    <div class="sub-section">
+      <div class="sub-title required">【2-1】児童対象性暴力等対処規程の作成 <span class="req-badge">認定必須</span></div>
+      <div class="check-item important"><input type="checkbox" id="c201"><label for="c201">性暴力・不適切な行為の定義と禁止事項を明記した</label></div>
+      <div class="check-item"><input type="checkbox" id="c202"><label for="c202">不適切な行為の具体例（SNS私的やりとり・私物スマホでの撮影・二人きりの接触等）を記載した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c203"><label for="c203">相談窓口の設置と運営方法を規程に盛り込んだ</label></div>
+      <div class="check-item important"><input type="checkbox" id="c204"><label for="c204">疑わしい事案が発生した場合の調査手順（聴き取り方法・記録方法等）を定めた</label></div>
+      <div class="check-item"><input type="checkbox" id="c205"><label for="c205">被害児童等の保護・支援方法を定めた</label></div>
+      <div class="check-item important"><input type="checkbox" id="c206"><label for="c206">加害が疑われる従事者への暫定的措置（接触回避・業務外し・自宅待機等）を定めた</label></div>
+      <div class="check-item"><input type="checkbox" id="c207"><label for="c207">規程を全従事者に周知・説明した（周知記録を保管）</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title required">【2-2】情報管理規程の作成 <span class="req-badge">認定必須</span></div>
+      <div class="check-item important"><input type="checkbox" id="c208"><label for="c208">情報管理責任者を選任し、規程に明記した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c209"><label for="c209">犯罪事実確認書等の取扱者を必要最小限に限定する旨を定めた</label></div>
+      <div class="check-item"><input type="checkbox" id="c210"><label for="c210">アクセス権限の設定ルールを定めた</label></div>
+      <div class="check-item"><input type="checkbox" id="c211"><label for="c211">書面の施錠管理・電子データの暗号化等の物理的・技術的管理方法を定めた</label></div>
+      <div class="check-item important"><input type="checkbox" id="c212"><label for="c212">犯歴情報の目的外利用・第三者提供の禁止を明記した</label></div>
+      <div class="check-item"><input type="checkbox" id="c213"><label for="c213">犯罪事実確認書の廃棄・消去のルールと時期を定めた</label></div>
+      <div class="check-item important"><input type="checkbox" id="c214"><label for="c214">情報漏洩発生時の対応（こども家庭庁への報告義務・個人情報保護委員会への報告等）を定めた</label></div>
+      <div class="check-item"><input type="checkbox" id="c215"><label for="c215">帳簿の備付けと保存期間を定めた</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【2-3】就業規則の整備</div>
+      <div class="info-box">
+        <div class="box-title">ℹ️ なぜ就業規則の整備が必要なのか</div>
+        性犯罪歴が判明した従業員への配置転換・内定取消・解雇等の対応を法的に有効に行うためには、<strong>就業規則への根拠規定の追加が不可欠</strong>です。根拠がないと措置が認められない可能性があります。
+      </div>
+      <div class="check-item important"><input type="checkbox" id="c216"><label for="c216">性犯罪歴が判明した場合の配置転換の根拠規定を追加した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c217"><label for="c217">性犯罪歴が判明した場合の内定取消・解雇の根拠規定を追加した</label></div>
+      <div class="check-item"><input type="checkbox" id="c218"><label for="c218">「重要な経歴の詐称」を懲戒事由・解雇事由として明記した</label></div>
+      <div class="check-item"><input type="checkbox" id="c219"><label for="c219">試用期間の解約事由として性犯罪歴の虚偽申告を追加した</label></div>
+      <div class="check-item"><input type="checkbox" id="c220"><label for="c220">犯罪事実確認への協力拒否に対する対応を就業規則に定めた</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【2-4】採用プロセスの整備</div>
+      <div class="check-item important"><input type="checkbox" id="c221"><label for="c221">募集要項・求人票に「性犯罪歴がないこと」を採用条件として明記した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c222"><label for="c222">選考時に誓約書（性犯罪歴がないことの確認書）を徴求するプロセスを構築した</label></div>
+      <div class="check-item"><input type="checkbox" id="c223"><label for="c223">内定通知書に「重要な経歴の詐称」を内定取消事由として明記した</label></div>
+      <div class="check-item"><input type="checkbox" id="c224"><label for="c224">性犯罪歴確認への協力を採用条件とする旨を求職者に説明できる体制を整えた</label></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PHASE 3 ===== -->
+<div class="phase-card phase-3" id="phase-3">
+  <div class="phase-header" onclick="togglePhase('phase-3')">
+    <div class="phase-num" id="pnum-3">3</div>
+    <div class="phase-title"><h2>認定申請手続きチェック</h2><p>申請書類作成・手数料準備・オンライン申請の実施</p></div>
+    <div class="phase-counter" id="counter3">0/15</div>
+  </div>
+  <div class="phase-body">
+    <div class="phase-desc">規程・書類の整備が完了したら、こども家庭庁のオンラインシステムで認定申請を行います。施行日（2026年12月25日）に間に合わせるため、審査期間（標準1〜2か月）を考慮し、<strong>遅くとも2026年10月頃</strong>までに申請を完了させましょう。</div>
+    <div class="sub-section">
+      <div class="sub-title">【3-1】申請書類の作成</div>
+      <div class="check-item important"><input type="checkbox" id="c301"><label for="c301">申請書（事業者の氏名・名称、住所、事業の種類等）を作成した</label></div>
+      <div class="check-item"><input type="checkbox" id="c302"><label for="c302">民間教育保育等事業の概要を説明する資料を作成した</label></div>
+      <div class="check-item"><input type="checkbox" id="c303"><label for="c303">事業所の名称と所在地を記載した書類を準備した</label></div>
+      <div class="check-item"><input type="checkbox" id="c304"><label for="c304">教育保育等従事者の業務の概要・概数を記載した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c305"><label for="c305">犯罪事実確認を適切に実施する旨の誓約書を準備した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c306"><label for="c306">認定基準に適合していることを証する資料を準備した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c307"><label for="c307">児童対象性暴力等対処規程を添付書類として準備した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c308"><label for="c308">情報管理規程を添付書類として準備した</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【3-2】手数料の準備</div>
+      <div class="info-box">
+        <div class="box-title">💰 申請手数料</div>
+        オンライン申請：<strong>30,000円</strong>／書面申請：31,500円（1事業ごとに必要）<br>
+        更新料はなし（一度きりの費用）。複数事業を運営する場合は事業数×手数料が必要です。
+      </div>
+      <div class="check-item important"><input type="checkbox" id="c309"><label for="c309">申請手数料（オンライン30,000円）の支払い準備をした</label></div>
+      <div class="check-item"><input type="checkbox" id="c310"><label for="c310">複数事業を運営する場合、事業ごとに手数料が必要であることを確認した</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【3-3】オンライン申請の実施</div>
+      <div class="check-item important"><input type="checkbox" id="c311"><label for="c311">こども家庭庁のオンラインシステムにGビズIDでログインした</label></div>
+      <div class="check-item important"><input type="checkbox" id="c312"><label for="c312">必要事項を入力し、書類をアップロードして申請した</label></div>
+      <div class="check-item"><input type="checkbox" id="c313"><label for="c313">手数料を納付した</label></div>
+      <div class="check-item"><input type="checkbox" id="c314"><label for="c314">申請受付番号を記録・保管した</label></div>
+      <div class="check-item warning"><input type="checkbox" id="c315"><label for="c315">施行日（2026年12月25日）に間に合わせるため、遅くとも10月頃までに申請完了する計画を立てた</label></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PHASE 4 ===== -->
+<div class="phase-card phase-4" id="phase-4">
+  <div class="phase-header" onclick="togglePhase('phase-4')">
+    <div class="phase-num" id="pnum-4">4</div>
+    <div class="phase-title"><h2>犯罪事実確認の実施チェック</h2><p>認定取得後 ｜ 新規採用者・現職者・5年ごとの再確認・防止措置</p></div>
+    <div class="phase-counter" id="counter4">0/16</div>
+  </div>
+  <div class="phase-body">
+    <div class="phase-desc">認定取得後、最も重要な義務が「犯罪事実確認」です。こども家庭庁を通じて法務省のデータベースに照会を行い、特定性犯罪（不同意わいせつ・児童買春・児童ポルノ・痴漢・盗撮等）の前科を確認します。</div>
+    <div class="inner-timeline">
+      <h4>⏱️ 犯罪事実確認の対象と期限</h4>
+      <table>
+        <tr><th>対象者</th><th>実施期限</th><th>備考</th></tr>
+        <tr><td>新規採用・配置転換</td><td><strong>業務開始前</strong></td><td>急な欠員等やむを得ない場合：6か月以内</td></tr>
+        <tr><td>認定時現職者</td><td><strong>認定日から1年以内</strong></td><td>完了後、こども家庭庁への届出が必要</td></tr>
+        <tr><td>一度確認済の者</td><td><strong>5年ごとに再確認</strong></td><td>台帳等での管理が必要</td></tr>
+      </table>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【4-1】新規採用者・配置転換者への対応</div>
+      <div class="check-item important"><input type="checkbox" id="c401"><label for="c401">業務開始前（従事開始前）までに犯罪事実確認書の交付申請を行った</label></div>
+      <div class="check-item important"><input type="checkbox" id="c402"><label for="c402">確認に必要な時間（日本国籍：2週間〜1か月／外国籍：1〜2か月）を採用スケジュールに組み込んだ</label></div>
+      <div class="check-item"><input type="checkbox" id="c403"><label for="c403">急な欠員等でやむを得ない場合の特例（6か月以内確認）の適用要件を確認した</label></div>
+      <div class="check-item warning"><input type="checkbox" id="c404"><label for="c404">確認が済むまでの間、こどもと1対1にさせない等の暫定措置を実施した</label></div>
+      <div class="check-item"><input type="checkbox" id="c405"><label for="c405">派遣労働者を受け入れる場合、派遣先として確認義務があることを認識した</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【4-2】認定時現職者への対応</div>
+      <div class="check-item important"><input type="checkbox" id="c406"><label for="c406">認定取得日から1年以内に全従事者の確認を完了するスケジュールを策定した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c407"><label for="c407">対象となる従事者（常勤・非常勤・ボランティア・派遣等すべて）をリストアップした</label></div>
+      <div class="check-item"><input type="checkbox" id="c408"><label for="c408">従事者本人に戸籍情報等の書類提出協力を依頼した（本人協力が必要）</label></div>
+      <div class="check-item important"><input type="checkbox" id="c409"><label for="c409">全従事者の確認が完了したら、こども家庭庁への届出を行った</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【4-3】5年ごとの再確認管理</div>
+      <div class="check-item important"><input type="checkbox" id="c410"><label for="c410">初回確認後、5年ごとに再確認が必要であることを認識した</label></div>
+      <div class="check-item"><input type="checkbox" id="c411"><label for="c411">従事者ごとに確認日を記録し、再確認スケジュールを管理する台帳を整備した</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【4-4】特定性犯罪事実該当者への対応（防止措置）</div>
+      <div class="alert-box">
+        <div class="box-title">⚠️ 防止措置は法律上の義務です</div>
+        特定性犯罪事実に該当する者を対象業務に従事させることは禁止されています。「おそれがない」と判断できる特段の事情がある場合は極めて限定的です。
+      </div>
+      <div class="check-item important"><input type="checkbox" id="c412"><label for="c412">特定性犯罪事実該当者は原則として対象業務に従事させない旨の社内方針を定めた</label></div>
+      <div class="check-item important"><input type="checkbox" id="c413"><label for="c413">新規採用者：内定取消等の対応手順を就業規則・採用プロセスに整備した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c414"><label for="c414">現職者：対象業務以外への配置転換等の対応手順を整備した</label></div>
+      <div class="check-item"><input type="checkbox" id="c415"><label for="c415">被害申告があった場合：被害児童等と加害疑義者の接触回避（自宅待機・別業務）の手順を定めた</label></div>
+      <div class="check-item"><input type="checkbox" id="c416"><label for="c416">不適切な行為が確認された場合の対応手順（被害確認→防止措置→調査）を定めた</label></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PHASE 5 ===== -->
+<div class="phase-card phase-5" id="phase-5">
+  <div class="phase-header" onclick="togglePhase('phase-5')">
+    <div class="phase-num" id="pnum-5">5</div>
+    <div class="phase-title"><h2>安全確保措置（日常的な措置）チェック</h2><p>早期把握・相談体制・研修実施・認定マーク掲示</p></div>
+    <div class="phase-counter" id="counter5">0/18</div>
+  </div>
+  <div class="phase-body">
+    <div class="phase-desc">犯罪事実確認だけでなく、日常的な安全確保措置の実施も義務付けられています。こどもが安心して相談できる環境づくりと、従事者の意識向上が重要です。</div>
+    <div class="sub-section">
+      <div class="sub-title">【5-1】早期把握のための措置</div>
+      <div class="check-item important"><input type="checkbox" id="c501"><label for="c501">こどもや保護者との定期的な面談・アンケートの実施体制を整えた</label></div>
+      <div class="check-item"><input type="checkbox" id="c502"><label for="c502">こどもの日常的な様子を観察・記録する仕組みを導入した</label></div>
+      <div class="check-item"><input type="checkbox" id="c503"><label for="c503">異変を発見した場合の報告ルート（従事者→管理責任者）を整備・周知した</label></div>
+      <div class="check-item"><input type="checkbox" id="c504"><label for="c504">こどもと大人が1対1になる場面を最小化する環境整備を行った（物理的な対策）</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【5-2】相談体制の整備</div>
+      <div class="check-item important"><input type="checkbox" id="c505"><label for="c505">こどもが性暴力について相談しやすい窓口（担当者・連絡先）を設置・公開した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c506"><label for="c506">保護者向けの相談窓口を設置した</label></div>
+      <div class="check-item"><input type="checkbox" id="c507"><label for="c507">相談内容の秘密保持を保護者・こどもに周知した</label></div>
+      <div class="check-item"><input type="checkbox" id="c508"><label for="c508">相談があった場合の対応フロー（受付→調査→報告→措置→支援）を文書化した</label></div>
+      <div class="check-item"><input type="checkbox" id="c509"><label for="c509">外部専門機関（性暴力被害支援センター等）の連絡先を整備した</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【5-3】従事者への研修の実施</div>
+      <div class="check-item important"><input type="checkbox" id="c510"><label for="c510">性暴力・不適切な行為の定義・具体例に関する研修を計画・実施した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c511"><label for="c511">こども性暴力防止法の内容・対処規程について全従事者に説明した</label></div>
+      <div class="check-item"><input type="checkbox" id="c512"><label for="c512">情報管理の重要性と罰則について全従事者に周知した</label></div>
+      <div class="check-item"><input type="checkbox" id="c513"><label for="c513">研修の実施記録（日時・参加者・内容）を保管した</label></div>
+      <div class="check-item"><input type="checkbox" id="c514"><label for="c514">新規採用時の研修実施を業務フローに組み込んだ</label></div>
+      <div class="check-item"><input type="checkbox" id="c515"><label for="c515">定期的（年1回以上）な研修実施計画を策定した</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【5-4】認定マーク（こまもろうマーク）の活用</div>
+      <div class="success-box">
+        <div class="box-title">✅ 認定マーク「こまもろう」について</div>
+        認定取得後は認定事業者であることを示すマークを掲示・表示できます。保護者の信頼獲得に有効です。ただし、認定取得前の使用は厳禁（罰則対象）です。
+      </div>
+      <div class="check-item"><input type="checkbox" id="c516"><label for="c516">認定取得後、認定事業者マーク「こまもろう」を適切な場所に掲示した</label></div>
+      <div class="check-item"><input type="checkbox" id="c517"><label for="c517">パンフレット・ホームページ・名刺・受付・看板等に認定マークを表示した</label></div>
+      <div class="check-item warning"><input type="checkbox" id="c518"><label for="c518">認定取得前は認定マークを使用しないことを社内で徹底した（無断使用は罰則対象）</label></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PHASE 6 ===== -->
+<div class="phase-card phase-6" id="phase-6">
+  <div class="phase-header" onclick="togglePhase('phase-6')">
+    <div class="phase-num" id="pnum-6">6</div>
+    <div class="phase-title"><h2>継続的な管理・報告チェック</h2><p>認定維持 ｜ 定期報告・帳簿管理・変更届出・国の監督への対応</p></div>
+    <div class="phase-counter" id="counter6">0/13</div>
+  </div>
+  <div class="phase-body">
+    <div class="phase-desc">認定はゴールではなくスタートです。認定後も継続的な義務を果たす必要があります。定期報告の未提出や帳簿の不備は50万円以下の罰金の対象となります。</div>
+    <div class="sub-section">
+      <div class="sub-title">【6-1】定期報告（年1回）</div>
+      <div class="check-item important"><input type="checkbox" id="c601"><label for="c601">認定日から1年が経過する日の前日までに初回の定期報告を実施した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c602"><label for="c602">その後は1年ごとに定期報告（前月初日時点の状況）を行う体制・スケジュールを整えた</label></div>
+      <div class="check-item"><input type="checkbox" id="c603"><label for="c603">報告項目（犯罪事実確認の実施状況・情報管理状況・安全確保措置の運用実績等）を確認した</label></div>
+      <div class="check-item"><input type="checkbox" id="c604"><label for="c604">報告担当者を定め、業務フローに組み込んだ</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【6-2】帳簿・記録の管理</div>
+      <div class="check-item important"><input type="checkbox" id="c605"><label for="c605">犯罪事実確認の実施状況を記録する帳簿を整備した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c606"><label for="c606">帳簿を適切に保存する保管場所・保存期間を定めた</label></div>
+      <div class="check-item"><input type="checkbox" id="c607"><label for="c607">研修の実施記録（日時・参加者・内容）を整備・保管した</label></div>
+      <div class="check-item"><input type="checkbox" id="c608"><label for="c608">相談対応記録（日時・内容・対応経過）を適切に保管した</label></div>
+      <div class="check-item"><input type="checkbox" id="c609"><label for="c609">アンケート・面談記録を整備・保管した</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【6-3】変更届出の管理</div>
+      <div class="check-item"><input type="checkbox" id="c610"><label for="c610">事業の内容や体制に変更が生じた場合の届出手続き（変更届）を確認した</label></div>
+      <div class="check-item"><input type="checkbox" id="c611"><label for="c611">変更が生じた場合に速やかに届出を行う担当者・フローを定めた</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【6-4】国の監督対応の準備</div>
+      <div class="check-item"><input type="checkbox" id="c612"><label for="c612">報告徴収・立入検査等の国による監督に適切に対応できる体制を整えた</label></div>
+      <div class="check-item warning"><input type="checkbox" id="c613"><label for="c613">適合命令・是正命令を受けた場合の対応手順（期限内対応）を確認した</label></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PHASE 7 ===== -->
+<div class="phase-card phase-7" id="phase-7">
+  <div class="phase-header" onclick="togglePhase('phase-7')">
+    <div class="phase-num" id="pnum-7">7</div>
+    <div class="phase-title"><h2>罰則・リスク管理チェック</h2><p>罰則の理解・情報漏洩防止・認定取消リスクへの対応</p></div>
+    <div class="phase-counter" id="counter7">0/12</div>
+  </div>
+  <div class="phase-body">
+    <div class="phase-desc">認定事業者が義務に違反した場合、個人（役員・従業員）にも刑事責任が及ぶ可能性があります。特に情報漏洩は最も重い罰則が適用されます。認定取消の場合は2年間の再申請禁止と事業者名の公表が行われます。</div>
+    <div class="alert-box">
+      <div class="box-title">🚨 主な罰則（義務違反の場合）</div>
+      ① 情報漏洩・目的外利用：<strong>1年以下の拘禁刑または50万円以下の罰金（個人に科される）</strong><br>
+      ② 帳簿不備・立入検査拒否・報告義務違反：<strong>50万円以下の罰金</strong><br>
+      ③ 適合命令・是正命令違反：<strong>認定取消 ＋ 取消日から2年間再申請不可 ＋ 事業者名の公表</strong>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【7-1】罰則の理解と社内周知</div>
+      <div class="check-item important"><input type="checkbox" id="c701"><label for="c701">情報漏洩等の罰則（1年以下の拘禁刑または50万円以下の罰金）を役員・全従事者に周知した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c702"><label for="c702">罰則が「事業者」だけでなく「個人（役員・従業員）」にも科されることを周知した</label></div>
+      <div class="check-item"><input type="checkbox" id="c703"><label for="c703">帳簿不備・立入検査拒否等の罰則（50万円以下の罰金）を確認した</label></div>
+      <div class="check-item warning"><input type="checkbox" id="c704"><label for="c704">認定取消・違反時に事業者名が公表され、事業の信用に重大な影響が及ぶことを認識した</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【7-2】情報漏洩防止の徹底</div>
+      <div class="check-item important"><input type="checkbox" id="c705"><label for="c705">犯罪事実確認書に記載された情報を目的外に利用・第三者提供しないことを全従業員に徹底した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c706"><label for="c706">犯歴情報を扱う端末のセキュリティ対策（パスワード管理・暗号化・ロック等）を実施した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c707"><label for="c707">犯歴情報へのアクセス権限を必要最小限の者のみに設定した</label></div>
+      <div class="check-item"><input type="checkbox" id="c708"><label for="c708">書面の犯罪事実確認書等は施錠可能な場所に保管することを徹底した</label></div>
+      <div class="check-item important"><input type="checkbox" id="c709"><label for="c709">情報漏洩が発生した場合の報告フロー（こども家庭庁・個人情報保護委員会への速報）を整備した</label></div>
+    </div>
+    <div class="sub-section">
+      <div class="sub-title">【7-3】認定維持のための内部チェック</div>
+      <div class="check-item"><input type="checkbox" id="c710"><label for="c710">認定基準への適合状況を定期的に内部確認（内部監査）する体制を整えた</label></div>
+      <div class="check-item"><input type="checkbox" id="c711"><label for="c711">体制・業務内容の変更時に認定基準への適合を再確認するプロセスを設けた</label></div>
+      <div class="check-item"><input type="checkbox" id="c712"><label for="c712">法令・ガイドラインの改正情報をこども家庭庁ウェブサイト等で継続的にチェックする体制を整えた</label></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== REF ===== -->
+<div class="ref-section">
+  <h3>📌 参考情報・重要な数字</h3>
+  <div class="ref-grid">
+    <div class="ref-item"><div class="ref-label">📅 施行日</div><div class="ref-value">2026年12月25日</div></div>
+    <div class="ref-item"><div class="ref-label">💰 認定申請手数料</div><div class="ref-value">オンライン：30,000円 ／ 書面：31,500円（1事業ごと・更新料なし）</div></div>
+    <div class="ref-item"><div class="ref-label">⏱️ 審査期間の目安</div><div class="ref-value">標準1〜2か月程度（施行日に間に合わせるには10月頃までに申請）</div></div>
+    <div class="ref-item"><div class="ref-label">🔍 犯罪事実確認の所要時間</div><div class="ref-value">日本国籍：2週間〜1か月 ／ 外国籍：1〜2か月</div></div>
+    <div class="ref-item"><div class="ref-label">📊 定期報告</div><div class="ref-value">年1回（認定日から1年以内に初回、その後1年ごと）</div></div>
+    <div class="ref-item"><div class="ref-label">🔄 再確認周期</div><div class="ref-value">5年ごとに再確認が必要</div></div>
+    <div class="ref-item"><div class="ref-label">🌐 こども家庭庁（公式）</div><div class="ref-value"><a href="https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou" target="_blank">こども性暴力防止法ページ →</a></div></div>
+    <div class="ref-item"><div class="ref-label">🔑 GビズID取得</div><div class="ref-value"><a href="https://gbiz-id.go.jp/" target="_blank">https://gbiz-id.go.jp/ →</a></div></div>
+  </div>
+  <div class="disclaimer">⚠️ 免責事項：本チェックリストは2026年3月時点の情報に基づき作成しております。法令・ガイドラインの改正・確定により内容が変更される場合があります。最終的な実務対応については、行政書士・社会保険労務士・弁護士等の専門家にご相談ください。</div>
+</div>
+
+<!-- ===== SHARE ===== -->
+<div class="share-section">
+  <h3>📢 このチェックリストをシェアする</h3>
+  <div class="share-btns">
+    <a class="share-btn tw" href="https://twitter.com/intent/tweet?text=【日本版DBS】認定対象事業者向け対応チェックリスト（全7フェーズ・110項目）2026年12月25日施行対応版&url=https://www.genspark.ai/agents?id=c48cd97a-34e1-4adf-83bb-c59ab46b1d80&hashtags=日本版DBS,こども性暴力防止法" target="_blank">𝕏 でシェア</a>
+    <button class="share-btn copy" onclick="copyURL()">🔗 URLをコピー</button>
+    <button class="share-btn print" onclick="window.print()">🖨️ 印刷する</button>
+  </div>
+</div>
+
+<div class="footer">
+  日本版DBS（こども性暴力防止法）認定対象事業者 対応チェックリスト ｜ 2026年3月版<br>
+  参考：<a href="https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou" target="_blank">こども家庭庁 こども性暴力防止法</a>
+</div>
+</div>
+
+<!-- ===== CELEBRATION ===== -->
+<div id="celebration">
+  <div class="cele-card">
+    <div class="cele-emoji">🎉</div>
+    <div class="cele-title">全項目チェック完了！</div>
+    <div class="cele-sub">お疲れさまでした！<br>全 <strong id="celeTotalNum"></strong> 項目のチェックが完了しました。<br>2026年12月25日の施行に向けて<br>万全の準備ができています。</div>
+    <button class="cele-close" onclick="document.getElementById('celebration').classList.remove('show')">閉じる</button>
+  </div>
+</div>
+
+<script>
+const PHASES=[
+  {id:'phase-1',color:'#1E88E5'},
+  {id:'phase-2',color:'#9C27B0'},
+  {id:'phase-3',color:'#FF6D00'},
+  {id:'phase-4',color:'#00897B'},
+  {id:'phase-5',color:'#0288D1'},
+  {id:'phase-6',color:'#7CB342'},
+  {id:'phase-7',color:'#E53935'},
+];
+let hideChecked=false,prevPct=-1;
+
+function buildMiniBars(){
+  const c=document.getElementById('miniBarContainer');
+  PHASES.forEach((p,i)=>{
+    c.innerHTML+=`<div class="pmb" id="mb${i+1}"><div class="pmb-label">P${i+1}</div><div class="pmb-track"><div class="pmb-fill" id="mf${i+1}" style="background:${p.color};width:0%"></div></div><div class="pmb-pct" id="mp${i+1}">0%</div></div>`;
+  });
+}
+
+function updateProgress(){
+  const all=document.querySelectorAll('input[type="checkbox"]');
+  const done=document.querySelectorAll('input[type="checkbox"]:checked');
+  const total=all.length,d=done.length;
+  const pct=total>0?Math.round(d/total*100):0;
+  document.getElementById('progressBar').style.width=pct+'%';
+  document.getElementById('sbBar').style.width=pct+'%';
+  document.getElementById('progressPct').textContent=pct;
+  document.getElementById('sbPct').textContent=pct;
+  document.getElementById('checkedCount').textContent=d;
+  document.getElementById('totalCount').textContent=total;
+  document.getElementById('heroTotal').textContent=total;
+  PHASES.forEach((p,i)=>{
+    const ph=document.getElementById(p.id);
+    const pa=ph.querySelectorAll('input[type="checkbox"]');
+    const pd=ph.querySelectorAll('input[type="checkbox"]:checked');
+    const pp=pa.length>0?Math.round(pd.length/pa.length*100):0;
+    const done2=pd.length===pa.length&&pa.length>0;
+    const ctr=document.getElementById('counter'+(i+1));
+    if(ctr)ctr.textContent=pd.length+'/'+pa.length+' 完了';
+    const mf=document.getElementById('mf'+(i+1));
+    const mp=document.getElementById('mp'+(i+1));
+    const mb=document.getElementById('mb'+(i+1));
+    if(mf){mf.style.width=pp+'%';mf.style.background=done2?'#43A047':p.color;}
+    if(mp)mp.textContent=pp+'%';
+    if(mb)mb.className='pmb'+(done2?' done':'');
+    if(done2)ph.classList.add('completed');
+    else ph.classList.remove('completed');
+  });
+  document.querySelectorAll('.check-item').forEach(item=>{
+    const cb=item.querySelector('input[type="checkbox"]');
+    if(hideChecked&&cb&&cb.checked)item.style.display='none';
+    else item.style.display='';
+  });
+  if(pct===100&&prevPct!==100){
+    document.getElementById('celeTotalNum').textContent=total;
+    document.getElementById('celebration').classList.add('show');
+  }
+  prevPct=pct;
+  saveState();
+}
+
+function saveState(){
+  const s={};
+  document.querySelectorAll('input[type="checkbox"]').forEach(cb=>{s[cb.id]=cb.checked;});
+  try{localStorage.setItem('dbs_cl_v2',JSON.stringify(s));}catch(e){}
+}
+
+function loadState(){
+  try{
+    const saved=JSON.parse(localStorage.getItem('dbs_cl_v2')||'{}');
+    Object.keys(saved).forEach(id=>{const el=document.getElementById(id);if(el)el.checked=saved[id];});
+  }catch(e){}
+}
+
+function togglePhase(id){document.getElementById(id).classList.toggle('collapsed');}
+
+function toggleHide(){
+  hideChecked=!hideChecked;
+  document.getElementById('hideBtn').textContent=hideChecked?'✅ 完了を表示':'✅ 完了を隠す';
+  updateProgress();
+}
+
+function resetAll(){
+  if(!confirm('すべてのチェックをリセットしますか？'))return;
+  document.querySelectorAll('input[type="checkbox"]').forEach(cb=>{cb.checked=false;});
+  try{localStorage.removeItem('dbs_cl_v2');}catch(e){}
+  updateProgress();
+}
+
+function copyURL(){
+  const url=location.href;
+  navigator.clipboard.writeText(url).then(()=>{
+    alert('URLをコピーしました！');
+  }).catch(()=>{prompt('以下のURLをコピーしてください：',url);});
+}
+
+document.addEventListener('DOMContentLoaded',()=>{
+  buildMiniBars();
+  loadState();
+  updateProgress();
+  document.querySelectorAll('input[type="checkbox"]').forEach(cb=>{
+    cb.addEventListener('change',updateProgress);
+  });
+});
+</script>
+</body>
+</html>
